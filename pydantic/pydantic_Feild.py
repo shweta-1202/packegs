@@ -18,7 +18,7 @@ print(item.model_dump())
 
 class teacher(BaseModel):
     name: str = Field(min_length=3, max_length=50)
-    salary: float = Field(gt=0, lt=100000, description="Must be greater than zero")
+    salary: float = Field(gt=0, lt=90000, description="Must be greater than zero")
     email: EmailStr
     
 school = teacher(
